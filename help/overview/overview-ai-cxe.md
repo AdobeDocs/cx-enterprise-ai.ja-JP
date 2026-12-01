@@ -16,14 +16,16 @@ role_v2:
     internal-label: Admin
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b3dc06bee6033c99b8c850e32e0f603be1fb49ed
+source-git-commit: 3d7d953c7a214bdfcf8fab3f81bf9fa2502dae55
 workflow-type: tm+mt
-source-wordcount: '483'
-ht-degree: 6%
+source-wordcount: '572'
+ht-degree: 5%
 ---
 # CX Enterprise の AI について
 
-Adobe CX Enterpriseのアプリケーションでは、AIを次の2つの補完的な方法で利用します。コンテンツの作成や回答の取得を直接指示する&#x200B;**生成AI**&#x200B;と、マルチステップの作業を計画および実行する&#x200B;**エージェント型AI**&#x200B;が、お客様の監視下で実行されます。 次のトピックでは、CX Enterpriseで利用できるAIの種類を大まかに説明します。
+[!DNL CX Enterprise Coworker]は、カスタマーエクスペリエンスとマーケティング業務のためのAdobeのエージェント型チームメイトです。目標を記述し、同僚がAdobe アプリケーション全体の作業を計画、実行、検証し、監視します。 CoworkerのオーケストレーションエンジンはAdobe Experience Platform Agent Orchestratorの進化であり、ライセンス済みアプリケーションで既に利用可能な専用のExperience Platform Agentsに取って代わるのではなく、併用して動作します。 Adobe CX Enterpriseのアプリケーションでは、AIを次の2つの補完的な方法で利用します。コンテンツの作成や回答の取得を直接指示する&#x200B;**生成AI**&#x200B;と、マルチステップの作業を計画および実行する&#x200B;**エージェント型AI**&#x200B;が、お客様の監視下で実行されます。
+
+次のトピックでは、現在CX Enterprise全体で生成AIとエージェンティック AIが利用できる場所と、Workfront、AI アシスタント、Experience Platform Agentsの連携の仕組みについて説明します。
 
 ## このセクションでは
 
@@ -52,4 +54,4 @@ AI アシスタントとExperience Platform Agentsは、サンドボックスに
 1. **AI クレジットの使用**&#x200B;を読んで、使用がコストにどのように変換されるかを理解してください。これにより、財務と調達に対する期待値を設定できます。
 1. ガバナンス チームに&#x200B;**Agentic AI監視** ダッシュボード権限を設定して、導入と使用状況を初日から確認できるようにします。
 1. **生成AI コンテンツの透明性**&#x200B;を参照して、AIが生成したコンテンツに対して、チームが公開するコンテンツに自動的に適用される情報開示について確認してください。
-1. Adobe管理者と協力して、上記の&#x200B;**アクセス要件**&#x200B;を開始する前に完了し、CX Enterprise アプリケーション [&#128279;](../home.md)のAIにユーザーを誘導して、AI アシスタント、Agent Orchestrator、CX Enterprise Coworkerに関する実践的なガイダンスを提供します。
+1. Adobe管理者と協力して、上記の&#x200B;**アクセス要件**&#x200B;を開始する前に完了し、CX Enterprise アプリケーション [&#128279;](../home.md)でAIにユーザーを誘導して、AI アシスタント、Agent Orchestrator、CX Enterprise [Coworker](https://experienceleague.adobe.com/ja/docs/coworker/content/home)に関する実践的なガイダンスを提供します。
