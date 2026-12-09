@@ -23,7 +23,7 @@ Adobe Real-Time CDPのMCP統合を利用すれば、API呼び出しを記述し�
 >
 >[!DNL Real-Time CDP] MCP Betaは2027年1月31日に終了します。 この日付以降、MCP クライアントをBeta サーバーに接続できなくなります。
 >
->[!DNL Real-Time CDP]さんと引き続き作業を行う場合は、[Adobe CX Enterprise CoworkerをAI プラットフォームに使用してください](https://experienceleague.adobe.com/en/docs/coworker/content/ai-platforms){target="_blank"}。
+>[!DNL Real-Time CDP]さんと引き続き作業を行う場合は、[Adobe CX Enterprise CoworkerをAI プラットフォームに使用してください](https://experienceleague.adobe.com/ja/docs/coworker/content/ai-platforms){target="_blank"}。
 >[!DNL Claude]、[!DNL ChatGPT]または[!DNL Microsoft Copilot]の前提条件とセットアップ手順を確認してください。
 
 >[!AVAILABILITY]
@@ -87,7 +87,7 @@ Real-Time CDP MCP サーバーは、**監視およびトリアージ**&#x200B;�
 
 [!DNL Real-Time CDP] MCP Betaは2027年1月31日に終了します。 これらの接続手順は、Betaへのアクセス権を既に持っている組織に適用されます。
 
-[!DNL Real-Time CDP]で引き続き作業を行う場合は、[Coworkerの前提条件とセットアップ手順](https://experienceleague.adobe.com/en/docs/coworker/content/ai-platforms){target="_blank"}を確認してください。
+[!DNL Real-Time CDP]で引き続き作業を行う場合は、[Coworkerの前提条件とセットアップ手順](https://experienceleague.adobe.com/ja/docs/coworker/content/ai-platforms){target="_blank"}を確認してください。
 
 ## 前提条件 {#mcp-prerequisites}
 
@@ -265,7 +265,7 @@ Real-Time CDP MCP サーバーは、[!DNL Claude]、[!DNL ChatGPT]、[!DNL Claud
 
 +++アクセス方法を教えてください。
 
-[!DNL Real-Time CDP]さんと引き続き作業を行う場合は、[Adobe CX Enterprise CoworkerをAI プラットフォームに使用してください](https://experienceleague.adobe.com/en/docs/coworker/content/ai-platforms){target="_blank"}。 前提条件と設定の手順を確認します。 MCP Betaは2027年1月31日に終了します。
+[!DNL Real-Time CDP]さんと引き続き作業を行う場合は、[Adobe CX Enterprise CoworkerをAI プラットフォームに使用してください](https://experienceleague.adobe.com/ja/docs/coworker/content/ai-platforms){target="_blank"}。 前提条件と設定の手順を確認します。 MCP Betaは2027年1月31日に終了します。
 +++
 
 +++認証の仕組み？
