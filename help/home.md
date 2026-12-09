@@ -25,9 +25,9 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 9dab42a742d258dd7d3dea3ae555a6f8b3ecac9b
+source-git-commit: 4d94fdf16646e0f79084447c53448358b788d461
 workflow-type: tm+mt
-source-wordcount: '800'
+source-wordcount: '797'
 ht-degree: 4%
 ---
 # CX ENTERPRISE製品のAI
@@ -72,7 +72,6 @@ Coworkerは、顧客体験とマーケティングのワークフローを自動
 このガイドでは、次のExperience Platform Agentsについて説明します。
 
 - [Audience Agent](./agents/audience.md)
-- [Data Insights Agent](./agents/cja-data-insights-agent.md)
 - [Experimentation Agent](./agents/agent-experiment.md)
 - [Field Discovery エージェント](./agents/field-discovery-agent.md)
 - [Journey Agent](./agents/ajo-agent.md)
