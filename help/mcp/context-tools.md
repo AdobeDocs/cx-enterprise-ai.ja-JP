@@ -2,9 +2,9 @@
 title: CX Coworker Gatewayのセッションコンテキストツール
 description: すべてのCX Coworker Gateway ツール呼び出しの整理、サンドボックス、データビューのコンテキストを設定するコアツールについて説明します。
 hide: true
-source-git-commit: 1f9534bea8653a8dcf4dc89f5f7f2702477b6c97
+source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
 workflow-type: tm+mt
-source-wordcount: '656'
+source-wordcount: '653'
 ht-degree: 1%
 ---
 # Adobe CX Coworker Gatewayのセッションコンテキストツール {#mcp-core}
@@ -15,7 +15,7 @@ Adobe CX Coworker Gatewayには、Adobeの組織、Adobe Experience Platform サ
 
 CX Coworker Gatewayは、1つのアクティブなAdobe組織に対するすべてのツール呼び出しをスコープします。 それ以外のコンテキスト要件は、製品によって異なります。
 
-- **Experience Platform ベースの製品** — [Real-Time CDP](rtcdp-mcp.md)、[Experience Platform](aep-mcp.md)、[Journey Optimizer](ajo-mcp.md) ツールは、Experience Platform サンドボックス内で動作します。 `core-set_sandbox`のセッションごとに1回サンドボックスを設定します。3つはすべて共有します。
+- **Experience Platform ベースの製品** — [!DNL Real-Time CDP]、[Experience Platform](aep-mcp.md)および[Journey Optimizer](ajo-mcp.md) ツールは、Experience Platform サンドボックス内で動作します。 `core-set_sandbox`のセッションごとに1回サンドボックスを設定します。3つはすべて共有します。
 - **その他の製品** — Experience Platform上に構築されていない製品では、サンドボックスコンテキストは使用されません。 例えば、[Customer Journey Analytics](cja-mcp.md)個のツールはデータビューに対して解決され、[Adobe Analytics](analytics-mcp.md)個のツールはレポートスイートに対して解決されます。
 
 セッションの開始時にコンテキストを1回設定：各プロダクトツールは、セッションの途中で組織、サンドボックス、データビューを切り替えません。
@@ -49,7 +49,7 @@ MCP クライアントに、1つの自然言語リクエストでこの設定を
 >
 >Adobe資格情報が1つの組織のみに属している場合、`core-list_orgs`と`core-switch_org`は引き続き機能しますが、有効な組織は同じになります。 Real-Time CDP、Experience Platform、またはJourney Optimizer ツールを使用する場合は`core-set_sandbox`に、Customer Journey Analytics ツールを使用する場合は`core-set_dataview`に電話する必要があります。
 
-## プロンプト例 {#mcp-core-examples}
+## サンプルプロンプト {#mcp-core-examples}
 
 | 目標 | プロンプトの例 |
 | --- | --- |
@@ -63,5 +63,5 @@ MCP クライアントに、1つの自然言語リクエストでこの設定を
 
 ## 関連ページ {#mcp-core-related}
 
-- [Adobe CX Coworker Gatewayをインストール &#x200B;](install.md) – 製品コンテキストの設定セクションを含む、MCP クライアントを接続する方法。
+- [Adobe CX Coworker Gatewayをインストール ](install.md) – 製品コンテキストの設定セクションを含む、MCP クライアントを接続する方法。
 - [CX Coworker Gateway tools](access.md)へのアクセス – 製品別のアクセス要件。
