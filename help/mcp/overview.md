@@ -1,10 +1,10 @@
 ---
 title: Adobe CX Coworker Gatewayの概要
-description: Adobe CX Coworker Gatewayは、Adobe CX Enterpriseの統合MCPであり、MCP クライアントがサポートされている製品ツールに単一で接続できます。
+description: Adobe CX Coworker Gatewayは、Adobe CX Enterpriseの統合MCPであり、MCP クライアントにサポートされている製品ツールへのシングルコネクションを提供します。
 hide: true
-source-git-commit: 1f9534bea8653a8dcf4dc89f5f7f2702477b6c97
+source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
 workflow-type: tm+mt
-source-wordcount: '469'
+source-wordcount: '451'
 ht-degree: 4%
 ---
 # Adobe CX Coworker Gateway {#mcp-overview}
@@ -38,9 +38,8 @@ CX Coworker Gatewayは、CX Coworker Gateway製品ツール用の管理エンド
 
 | 製品ツール | エンドポイントを通じて公開される情報 | 対象 | ドキュメント |
 | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Real-Time CDP** | オーディエンス、宛先、ソース、ID名前空間、アクティベーションの正常性（読み取り専用） | ベータ版 | [Real-Time CDP ツール &#x200B;](rtcdp-mcp.md) |
-| **Experience Platform** | スキーマ、データセット、データガバナンス、クエリサービス、監査イベント、オブザーバビリティ指標、サンドボックス正常性チェック評価（読み取り専用） | ベータ版 | [Experience Platform ツール &#x200B;](aep-mcp.md) |
-| **Journey Optimizer** | キャンペーン、ジャーニー、チャネル設定（読み取り専用）、コンテンツテンプレート、フラグメント、ランディングページ、インラインメッセージコンテンツ（読み取りと書き込み） | ベータ版 | [Journey Optimizer ツール &#x200B;](ajo-mcp.md) |
+| **Experience Platform** | スキーマ、データセット、データガバナンス、クエリサービス、監査イベント、オブザーバビリティ指標、サンドボックス正常性チェック評価（読み取り専用） | Beta | [Experience Platform ツール &#x200B;](aep-mcp.md) |
+| **Journey Optimizer** | キャンペーン、ジャーニー、チャネル設定（読み取り専用）、コンテンツテンプレート、フラグメント、ランディングページ、インラインメッセージコンテンツ（読み取りと書き込み） | Beta | [Journey Optimizer ツール &#x200B;](ajo-mcp.md) |
 | **Customer Journey Analytics** | データビュー、ディメンション、指標、レポート、セグメント、日付範囲、プロジェクト、オーディエンス（読み取りと書き込み） | 使用可能 | [Customer Journey Analytics ツール &#x200B;](cja-mcp.md) |
 | **Adobe Analytics** | レポートスイート、ディメンション、指標、レポート、セグメント、日付範囲、ワークスペースプロジェクト（サポートされているコンポーネントの読み取りと書き込み） | 使用可能 | [Adobe Analytics ツール &#x200B;](analytics-mcp.md) |
 | **Workfront** | プロジェクト、タスク、承認ワークフローの作業管理ツール | プレビュー | [Workfront MCP サーバー](https://experienceleague.adobe.com/ja/docs/workfront/using/basics/workfront-mcp-server/workfront-mcp-server-overview) |

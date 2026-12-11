@@ -2,9 +2,9 @@
 title: CX Coworker GatewayのCustomer Journey Analytics Tools
 description: Adobe CX Coworker Gatewayを通じて使用できるAdobe Customer Journey Analytics ツールについて説明します。
 hide: true
-source-git-commit: 1f9534bea8653a8dcf4dc89f5f7f2702477b6c97
+source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
 workflow-type: tm+mt
-source-wordcount: '673'
+source-wordcount: '670'
 ht-degree: 4%
 ---
 
@@ -28,7 +28,7 @@ Customer Journey Analytics ツールは、MCP クライアントから管理さ�
 
 >[!IMPORTANT]
 >
->読み取り専用の[Real-Time CDP](rtcdp-mcp.md)、[Experience Platform](aep-mcp.md)、および[Journey Optimizer](ajo-mcp.md)製品ツールとは異なり、Customer Journey Analytics ツールには書き込み操作が含まれます。 セグメント、計算指標、日付範囲、プロジェクト、オーディエンスを作成および更新できます。 MCPが開始したすべての変更を確認し、検証してから依存します。
+>読み取り専用の[!DNL Real-Time CDP]、[Experience Platform](aep-mcp.md)、[Journey Optimizer](ajo-mcp.md)製品ツールとは異なり、Customer Journey Analytics ツールには書き込み操作が含まれます。 セグメント、計算指標、日付範囲、プロジェクト、オーディエンスを作成および更新できます。 MCPが開始したすべての変更を確認し、検証してから依存します。
 
 ## 利用可能なツール {#mcp-tools}
 
@@ -61,7 +61,7 @@ Customer Journey Analytics ツールは、MCP クライアントから管理さ�
 | 作成と更新 | `upsertProject` | 新しいワークスペースプロジェクトを作成するか、既存のワークスペースプロジェクトを変更します。 |
 | 作成と更新 | `upsertAudience` | 新しいオーディエンス定義を作成するか、既存のオーディエンス定義を変更します。 |
 
-## プロンプト例 {#mcp-use-cases}
+## サンプルプロンプト {#mcp-use-cases}
 
 | 目標 | プロンプトの例 |
 | --- | --- |
