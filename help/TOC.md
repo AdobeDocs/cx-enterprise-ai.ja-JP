@@ -5,10 +5,10 @@ user-guide-description: 実用的なドキュメント、実装ガイダンス�
 description: CX EnterpriseのAI ツールについてご確認ください。 CX EnterpriseのAIを利用して、製品知識を向上させ、運用上のインサイトを得ることができます。
 role: Admin,User,Developer,Leader
 dummy: true
-source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
+source-git-commit: 42ebec1030b1b39bee8c9034ef3aae00c6ddf69b
 workflow-type: tm+mt
-source-wordcount: '215'
-ht-degree: 23%
+source-wordcount: '218'
+ht-degree: 22%
 ---
 
 # CX Enterprise の AI {#experience-cloud-ai}
@@ -30,6 +30,7 @@ ht-degree: 23%
 - エージェント AI {#agents}
   - [Agent Orchestrator](./agents/agent-orchestrator.md)
   - [Audience Agent](./agents/audience.md)
+  - [Data Insights Agent](./agents/cja-data-insights-agent.md)
   - [Data Management エージェント](./agents/data-management.md)
   - [実験エージェント](./agents/agent-experiment.md)
   - [Field Discovery エージェント](./agents/field-discovery-agent.md)
