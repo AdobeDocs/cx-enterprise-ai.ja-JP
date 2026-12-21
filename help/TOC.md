@@ -5,10 +5,10 @@ user-guide-description: 実用的なドキュメント、実装ガイダンス�
 description: CX EnterpriseのAI ツールについてご確認ください。 CX EnterpriseのAIを利用して、製品知識を向上させ、運用上のインサイトを得ることができます。
 role: Admin,User,Developer,Leader
 dummy: true
-source-git-commit: 42ebec1030b1b39bee8c9034ef3aae00c6ddf69b
+source-git-commit: 2b5555458ed26c91138e264161038793510ac3a2
 workflow-type: tm+mt
-source-wordcount: '218'
-ht-degree: 22%
+source-wordcount: '215'
+ht-degree: 23%
 ---
 
 # CX Enterprise の AI {#experience-cloud-ai}
@@ -36,7 +36,6 @@ ht-degree: 22%
   - [Field Discovery エージェント](./agents/field-discovery-agent.md)
   - [Journey Agent](./agents/ajo-agent.md)
   - [製品サポート担当者](./agents/product-support.md)
-  - [SQL データの準備](./agents/sql-data-prep.md)
   - [Adobe Marketing Agent for Microsoft 365 Copilot](./agents/ama-ms.md)
   - [Notifications エージェント](./agents/notifications.md)
   - [共同作業者トライアル](./agents/trial.md)
