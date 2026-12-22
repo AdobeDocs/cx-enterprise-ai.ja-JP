@@ -62,4 +62,4 @@ ht-degree: 4%
 >
 >Journey Agentは廃止され、Adobe CX Enterprise Coworkerに置き換えられました。 このページはメンテナンスされなくなりました。
 
-Adobe Journey Optimizerで自然言語を使用してジャーニーを作成、分析、最適化するには、代わりに[Journey Optimizerの共同作業者](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/coworker){target="_blank"}のドキュメントを参照してください。 Coworker Chat インターフェイスのツアーについては、[Coworker Chat UI ガイド &#x200B;](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}を参照してください。
+Adobe Journey Optimizerで自然言語を使用してジャーニーを作成、分析、最適化するには、代わりに[Journey Optimizerの共同作業者](https://experienceleague.adobe.com/ja/docs/journey-optimizer/using/coworker/coworker){target="_blank"}のドキュメントを参照してください。 Coworker Chat インターフェイスのツアーについては、[Coworker Chat UI ガイド &#x200B;](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/ui-guide){target="_blank"}を参照してください。
